@@ -3,36 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\EduHome\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\coursefeaturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\coursefeaturecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\implaments\\coursefeatureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\coursefeatureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\implaments\\sliderservive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\sliderservive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\implaments\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\implaments\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\services\\implaments\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\services\\implaments\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|c:\\users\\asus\\desktop\\eduhome\\eduhome\\dtos\\slider\\sliderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE6C7E38-BAA8-4786-927B-5838C6F1F2ED}|EduHome\\EduHome.csproj|solutionrelative:eduhome\\dtos\\slider\\sliderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -41,117 +33,91 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 45,
-          "SelectedChildIndex": 2,
+          "DockedHeight": 82,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CategoryService.cs",
-              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CategoryService.cs",
-              "RelativeToolTip": "EduHome\\Services\\Implaments\\CategoryService.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "SliderUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
+              "RelativeDocumentMoniker": "EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
+              "RelativeToolTip": "EduHome\\DTOS\\Slider\\SliderUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:22:37.176Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "EduHome\\Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "EduHome\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:22:24.508Z",
+              "WhenOpened": "2026-06-26T13:46:53.247Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CourseFeatureController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CourseFeatureController.cs",
-              "RelativeDocumentMoniker": "EduHome\\Controllers\\CourseFeatureController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CourseFeatureController.cs",
-              "RelativeToolTip": "EduHome\\Controllers\\CourseFeatureController.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAwCIAAABPAAAAAAAAAA==",
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "EduHome\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "EduHome\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwD8AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:21:33.888Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CoursesController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CoursesController.cs",
-              "RelativeDocumentMoniker": "EduHome\\Controllers\\CoursesController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\CoursesController.cs",
-              "RelativeToolTip": "EduHome\\Controllers\\CoursesController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAYwC0AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:11:01.237Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CourseService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CourseService.cs",
-              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CourseService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CourseService.cs",
-              "RelativeToolTip": "EduHome\\Services\\Implaments\\CourseService.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAuwEUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:01:27.513Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Program.cs",
-              "RelativeDocumentMoniker": "EduHome\\Program.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Program.cs",
-              "RelativeToolTip": "EduHome\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBAAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T09:55:13.199Z",
+              "WhenOpened": "2026-06-26T13:26:09.465Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CourseFeatureService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CourseFeatureService.cs",
-              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\CourseFeatureService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\CourseFeatureService.cs",
-              "RelativeToolTip": "EduHome\\Services\\Implaments\\CourseFeatureService.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAhAAAAAAAAAA==",
+              "Title": "SliderServive.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\SliderServive.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\SliderServive.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\SliderServive.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\SliderServive.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAIgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T10:15:23.701Z",
+              "WhenOpened": "2026-06-26T13:12:39.462Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ICourseService.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Interfaces\\ICourseService.cs",
-              "RelativeDocumentMoniker": "EduHome\\Services\\Interfaces\\ICourseService.cs",
-              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Interfaces\\ICourseService.cs",
-              "RelativeToolTip": "EduHome\\Services\\Interfaces\\ICourseService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "EduHome\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "EduHome\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wCQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T09:38:56.209Z",
+              "WhenOpened": "2026-06-26T12:37:17.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "EduHome\\Controllers\\EventController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Controllers\\EventController.cs",
+              "RelativeToolTip": "EduHome\\Controllers\\EventController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAowDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:26:22.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\EventService.cs",
+              "RelativeDocumentMoniker": "EduHome\\Services\\Implaments\\EventService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\EduHome\\EduHome\\Services\\Implaments\\EventService.cs",
+              "RelativeToolTip": "EduHome\\Services\\Implaments\\EventService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAwwJIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T11:44:08.888Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedHeight": 3,
+          "DockedHeight": 7,
           "SelectedChildIndex": -1,
           "Children": [
             {

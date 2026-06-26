@@ -1,7 +1,9 @@
 ﻿using EduHome.DTOS.Category;
+using EduHome.Services.Implaments;
 using EduHome.Services.Interfaces;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.OpenApi.Writers;
 using System.Threading.Tasks;
 
 namespace EduHome.Controllers
@@ -43,6 +45,29 @@ namespace EduHome.Controllers
             return StatusCode(200, result);
         }
 
-        
+        [HttpPatch]
+        public async Task<IActionResult> Update(Guid id,CategoryUpdateDTO dto)
+        {
+            var result = await _service.UpdateAsync(id, dto);
+
+            return result ? StatusCode(200, "Update succesfull") : BadRequest();
+        }
+
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetById(Guid id)
+        {
+            var result = await _service.GetById(id);
+            return StatusCode(200, result);
+        }
+
+
+        [HttpPatch("toggle/{id}")]
+        public async Task<IActionResult> Toggle(Guid id)
+        {
+            var result = await _service.ToggleAsync(id);
+
+            return result ? StatusCode(200, "Toggle succesfull") : BadRequest();
+        }
+
     }
 }

@@ -10,6 +10,7 @@ namespace EduHome.Models
         public string Degree { get; set; }
         public int Experience { get; set; }
         public string Faculty { get; set; }
+        public string ImageURL {get;set;}
         public List<Event> Events { get; set; } = new();
         public List<Hobby> Hobbies { get; set; } = new();
         public List<Skill> Skills { get; set; } = new();

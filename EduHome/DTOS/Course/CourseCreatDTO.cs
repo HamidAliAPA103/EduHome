@@ -8,6 +8,7 @@
         public string Info { get; set; }
         public decimal Price { get; set; }
         public Guid CategoryID { get; set; }
+        public Guid CourseID { get; set; }
         public List<string> Tags { get; set; } = new();
     }
 }

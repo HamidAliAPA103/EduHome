@@ -44,5 +44,30 @@ namespace EduHome.Controllers
         }
 
         //todo:get elave elemek
+
+        [HttpPatch]
+        public async Task<IActionResult> Update(Guid id,CourseUpdateDTO dto)
+        {
+            var result = await _service.UpdateAsync(id, dto);
+
+            return result ? StatusCode(200 ,"Update succesfull") : BadRequest();
+        }
+
+        [HttpPatch("toggle/{id}")]
+
+        public async Task<IActionResult> Toggle(Guid id)
+        {
+            var result = await _service.ToggleAsync(id);
+
+            return result ? StatusCode(200, "Toggle succesfull") : BadRequest();
+        }
+
+
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetById(Guid id)
+        {
+            var result = await _service.GetByID(id);
+            return StatusCode(200, result);
+        }
     }
 }

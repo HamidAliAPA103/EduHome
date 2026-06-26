@@ -4,6 +4,7 @@ namespace EduHome.Models
     public class Event : BaseEntity
     {
         public string Image { get; set; }
+        public string ImageUrl { get; set; }
         public string Title { get; set; }
         public string Desc { get; set; }
         public DateTime StartTime { get; set; }

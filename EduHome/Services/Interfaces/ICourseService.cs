@@ -9,5 +9,12 @@ namespace EduHome.Services.Interfaces
         Task<List<CourseGetDTO>> GetAllAsync();
 
         Task<bool> RemoveAsync(Guid id);
+
+        Task<bool> UpdateAsync(Guid id,CourseUpdateDTO dto);
+
+        Task<bool> ToggleAsync(Guid id);
+
+        Task<CourseGetDTO> GetByID(Guid id);
+
     }
 }

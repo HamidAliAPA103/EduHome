@@ -10,11 +10,25 @@ var builder = WebApplication.CreateBuilder(args);
 //Service
 builder.Services.AddScoped<ICategoryService, CategoryService>();
 
+builder.Services.AddScoped<IBlogService,BlogService>();
+
+builder.Services.AddScoped<IEventService, EventService>();
+
+builder.Services.AddScoped<ISliderService,SliderServive>();
+
 builder.Services.AddScoped<ICourseService, CourseService>();
 
 builder.Services.AddHttpContextAccessor();
 
 builder.Services.AddScoped<ICourseFeatureService,CourseFeatureService>();
+
+builder.Services.AddScoped<ITagService, TagService>();
+
+builder.Services.AddScoped<ITeacherService, TeacherService>();
+
+builder.Services.AddScoped<IHobbyService, HobbyService>();
+
+builder.Services.AddScoped<ISkillService,SkillService>();
 
 // Add services to the container.
 

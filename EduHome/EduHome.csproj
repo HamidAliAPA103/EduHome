@@ -21,6 +21,10 @@
 
   <ItemGroup>
     <Folder Include="wwwroot\images\course\" />
+    <Folder Include="wwwroot\images\blog\" />
+    <Folder Include="wwwroot\images\event\" />
+    <Folder Include="wwwroot\images\slider\" />
+    <Folder Include="wwwroot\images\teacher\" />
   </ItemGroup>
 
 </Project>

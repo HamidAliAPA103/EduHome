@@ -52,5 +52,51 @@ namespace EduHome.Services.Implaments
 
             return dtos;
         }
+
+        public async Task<bool> UpdateAsync(Guid id, CategoryUpdateDTO dto)
+        {
+            var category = await _context.Categories.FindAsync(id);
+
+            if (category == null) return false;
+
+            category.CategoryName = dto.CategoryName != null ? dto.CategoryName : category.CategoryName;
+
+            var result = _context.Update(category);
+            if (result.State != EntityState.Modified) return false;
+            var saveCount = await _context.SaveChangesAsync();
+            return saveCount > 0;
+        }
+
+        public async Task<CategoryGetDTO> GetById(Guid id)
+        {
+            var courses = await _context.Categories.FindAsync(id);
+
+            if (courses == null)
+            {
+                throw new Exception("Category not found");
+            }
+
+            var dtos = new CategoryGetDTO()
+            {
+                CategoryName = courses.CategoryName,
+            };
+            return dtos;
+        }
+
+        public async Task<bool> ToggleAsync(Guid id)
+        {
+            var category = await _context.Categories.FindAsync(id);
+
+            if (category == null) return false;
+
+            category.IsDeleted = !category.IsDeleted;
+
+            category.DeletedAt = DateTime.Now;
+
+            var result = _context.Update(category);
+            if (result.State != EntityState.Modified) return false;
+            var saveCount = await _context.SaveChangesAsync();
+            return saveCount > 0;
+        }
     }
 }
