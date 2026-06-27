@@ -1,19 +1,20 @@
 ﻿using EduHome.DTOS.Category;
+using EduHome.DTOS.Responses;
 
 namespace EduHome.Services.Interfaces
 {
     public interface ICategoryService
     {
-        Task<bool> CreatAsync(CategoryCreateDTO dto);
-        Task<bool> RemoveAsync(Guid id);
-        Task<List<CategoryGetDTO>> GetAllAsync();
+        Task<ApiResponse> CreatAsync(CategoryCreateDTO dto);
+        Task<ApiResponse> RemoveAsync(Guid id);
+        Task<ApiResponse> GetAllAsync();
 
-        Task<bool> UpdateAsync(Guid id,CategoryUpdateDTO dto);
+        Task<ApiResponse> UpdateAsync(Guid id,CategoryUpdateDTO dto);
 
-        Task<CategoryGetDTO> GetById(Guid id);
+        Task<ApiResponse> GetById(Guid id);
 
 
-        Task<bool> ToggleAsync(Guid id);
+        Task<ApiResponse> ToggleAsync(Guid id);
 
 
     }

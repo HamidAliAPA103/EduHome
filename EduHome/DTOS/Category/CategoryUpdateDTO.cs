@@ -1,6 +1,6 @@
 ﻿namespace EduHome.DTOS.Category
 {
-    public class CategoryUpdateDTO
+    public record CategoryUpdateDTO
     {
         public string? CategoryName { get; set; }
 

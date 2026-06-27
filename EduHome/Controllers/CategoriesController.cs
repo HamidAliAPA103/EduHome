@@ -24,7 +24,7 @@ namespace EduHome.Controllers
         {
             var result = await _service.CreatAsync(dto);
 
-            return result ? StatusCode(201, "created succesful") : BadRequest();
+            return StatusCode(result.StatusCode, result);
         }
 
         [HttpDelete]
@@ -33,7 +33,8 @@ namespace EduHome.Controllers
         {
             var result = await _service.RemoveAsync(id);
 
-            return result ? StatusCode(204,"Remove succesful") : BadRequest(); 
+            return StatusCode(result.StatusCode, result);
+
         }
 
         [HttpGet]
@@ -42,7 +43,7 @@ namespace EduHome.Controllers
         {
             var result = await _service.GetAllAsync();
 
-            return StatusCode(200, result);
+            return StatusCode(result.StatusCode, result);
         }
 
         [HttpPatch]
@@ -50,14 +51,15 @@ namespace EduHome.Controllers
         {
             var result = await _service.UpdateAsync(id, dto);
 
-            return result ? StatusCode(200, "Update succesfull") : BadRequest();
+            return StatusCode(result.StatusCode, result);
+
         }
 
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(Guid id)
         {
             var result = await _service.GetById(id);
-            return StatusCode(200, result);
+            return StatusCode(result.StatusCode, result);
         }
 
 
@@ -66,7 +68,8 @@ namespace EduHome.Controllers
         {
             var result = await _service.ToggleAsync(id);
 
-            return result ? StatusCode(200, "Toggle succesfull") : BadRequest();
+            return StatusCode(result.StatusCode, result);
+
         }
 
     }

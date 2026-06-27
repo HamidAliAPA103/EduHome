@@ -1,5 +1,6 @@
 ﻿using EduHome.Data;
 using EduHome.DTOS.Category;
+using EduHome.DTOS.Responses;
 using EduHome.Models;
 using EduHome.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
@@ -16,7 +17,7 @@ namespace EduHome.Services.Implaments
             _context = context;
         }
 
-        public async Task<bool> CreatAsync(CategoryCreateDTO dto)
+        public async Task<ApiResponse> CreatAsync(CategoryCreateDTO dto)
         {
             Category category = new()
             {
@@ -25,78 +26,88 @@ namespace EduHome.Services.Implaments
             };
 
             var result = await _context.AddAsync(category);
-            if (result.State != EntityState.Added) return false;
+            if (result.State != EntityState.Added) return new ApiResponse() { StatusCode = 500, Message = "Create failed!" };
             var saveCount = await _context.SaveChangesAsync();
-            return saveCount > 0;
+            return saveCount > 0 ? new ApiResponse { StatusCode = 201, Message = "Created successfully!"} : 
+                new ApiResponse() { StatusCode = 500, Message = "Save failed!"};
         }
 
         
-        public async Task<bool> RemoveAsync(Guid id)
+        public async Task<ApiResponse> RemoveAsync(Guid id)
         {
             var category = await _context.Categories.FindAsync(id);
 
-            if (category == null) return false;
+            if (category == null) return new ApiResponse { StatusCode = 404, Message = "Category not found!" };
 
             var result = _context.Remove(category);
-            if(result.State != EntityState.Deleted) return false;
+            if(result.State != EntityState.Deleted) return new ApiResponse {StatusCode = 500, Message = "Delete failed!" };
             var saveCount = await _context.SaveChangesAsync();
-            return saveCount > 0;
+            return saveCount > 0 ? new ApiResponse { StatusCode = 204, Message = "Deleted successfully!" } :
+                new ApiResponse() { StatusCode = 500, Message = "Save failed!" };
 
         }
 
-        public async Task<List<CategoryGetDTO>> GetAllAsync()
+        public async Task<ApiResponse> GetAllAsync()
         {
-            var categories = await _context.Categories.ToListAsync();
+            var categories = await _context.Categories.Where(c => !c.IsDeleted).ToListAsync();
 
             var dtos = categories.Select(c => new CategoryGetDTO { CategoryName = c.CategoryName, CreatedAt = c.CreatedAt, DeletedAt = c.DeletedAt, ID = c.ID, IsDeleted = c.IsDeleted, UpdatedAt = c.UpdatedAt }).ToList();
 
-            return dtos;
+            return new ApiResponse { StatusCode = 200, Data = dtos, Message = $"Total: {dtos.Count.ToString()}"};
         }
 
-        public async Task<bool> UpdateAsync(Guid id, CategoryUpdateDTO dto)
+        public async Task<ApiResponse> UpdateAsync(Guid id, CategoryUpdateDTO dto)
         {
             var category = await _context.Categories.FindAsync(id);
 
-            if (category == null) return false;
+            if (category == null) return new ApiResponse { StatusCode = 404, Message = "Category not found!" };
 
             category.CategoryName = dto.CategoryName != null ? dto.CategoryName : category.CategoryName;
 
             var result = _context.Update(category);
-            if (result.State != EntityState.Modified) return false;
+            if (result.State != EntityState.Modified) return new ApiResponse { StatusCode = 500, Message = "Updated failed!" };
             var saveCount = await _context.SaveChangesAsync();
-            return saveCount > 0;
+            return saveCount > 0 ? new ApiResponse { StatusCode = 200, Message = "Updated successfully!" } :
+                new ApiResponse() { StatusCode = 500, Message = "Save failed!" };
         }
 
-        public async Task<CategoryGetDTO> GetById(Guid id)
-        {
-            var courses = await _context.Categories.FindAsync(id);
-
-            if (courses == null)
-            {
-                throw new Exception("Category not found");
-            }
-
-            var dtos = new CategoryGetDTO()
-            {
-                CategoryName = courses.CategoryName,
-            };
-            return dtos;
-        }
-
-        public async Task<bool> ToggleAsync(Guid id)
+        public async Task<ApiResponse> GetById(Guid id)
         {
             var category = await _context.Categories.FindAsync(id);
 
-            if (category == null) return false;
+            if (category == null) return new ApiResponse { StatusCode = 404, Message = "Category not found!" };
+
+            var dto = new CategoryGetDTO()
+            {
+                CategoryName = category.CategoryName,
+                ID = category.ID,
+                CreatedAt = category.CreatedAt,
+                DeletedAt = category.DeletedAt,
+                IsDeleted = category.IsDeleted,
+                UpdatedAt = category.UpdatedAt
+            };
+            return new ApiResponse { StatusCode = 200, Data = dto };
+        }
+
+        public async Task<ApiResponse> ToggleAsync(Guid id)
+        {
+            var category = await _context.Categories.FindAsync(id);
+
+            if (category == null) return new ApiResponse { StatusCode = 404, Message = "Category not found!" };
 
             category.IsDeleted = !category.IsDeleted;
 
             category.DeletedAt = DateTime.Now;
 
             var result = _context.Update(category);
-            if (result.State != EntityState.Modified) return false;
+            if (result.State != EntityState.Modified) return new ApiResponse { StatusCode = 500, Message = "Update failed!" };
             var saveCount = await _context.SaveChangesAsync();
-            return saveCount > 0;
+            return (saveCount > 0 && category.IsDeleted) ?
+                new ApiResponse { StatusCode = 204, Message = "Deleted temporarily!" }
+                :
+                (saveCount > 0 && !category.IsDeleted) ?
+                new ApiResponse { StatusCode = 200, Message = "Restored successfully!" } :
+                new ApiResponse { StatusCode = 500, Message = "Save failed!" };
         }
     }
 }

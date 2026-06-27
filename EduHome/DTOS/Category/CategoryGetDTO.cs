@@ -1,6 +1,6 @@
 ﻿namespace EduHome.DTOS.Category
 {
-    public class CategoryGetDTO
+    public record CategoryGetDTO
     {
         public Guid ID { get; set; }
         public DateTime CreatedAt { get; set; }
